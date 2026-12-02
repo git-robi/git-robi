@@ -9,7 +9,7 @@ Welcome to my GitHub! This is where I throw all my projects, some from 42 Barcel
 
 ## About me  
 I studied computer science at 42 Barcelona, dreaming of becoming a **Software Developer**  
-Now I full-time work as a Full Stack Developer in Milan! 
+Now I full-time work as a Software Developer in Milan! 
 
 ## What you’ll find here  
 **School projects** (because debugging C at 3 AM is a rite of passage)  
